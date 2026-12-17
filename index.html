@@ -1,91 +1,27 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Melissa Gonzalez | Engineering Portfolio</title>
+    <title>Home | Melissa Gonzalez</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
-
 <body>
-
-    <nav>
-        <a class="logo" href="index.html">MG.</a>
-
-        <div class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="projects.html">Projects</a>
-            <a href="experience.html">Experience</a>
-            <a href="about.html">About Me</a>
-            <a href="contact.html">Contact</a>
-        </div>
-    </nav>
-
-    <main>
-
-        <section class="hero" id="home">
-            <p class="eyebrow">MECHANICAL ENGINEERING & DESIGN</p>
-
-            <h1>Hi, I'm Melissa.</h1>
-
-            <h2>Designing ideas into reality.</h2>
-
-            <p>
-                I am a mechanical engineering student at the
-                University of Pennsylvania with interests in
-                mechanical design, manufacturing, and
-                product development.
-            </p>
-
-            <a class="button" href="projects.html">Explore my work</a>
-        </section>
-
-        <section id="projects">
-            <h2>Selected Projects</h2>
-
-            <div class="project-grid">
-
-                <article class="project-card">
-                    <h3>Wax 3D Printer</h3>
-                    <p>Product Design | Thermal Analysis</p>
-                </article>
-
-                <article class="project-card">
-                    <h3>Autonomous Robot Car</h3>
-                    <p>Mechatronics | Controls</p>
-                </article>
-
-                <article class="project-card">
-                    <h3>Vertical Axis Wind Turbine</h3>
-                    <p>Mechanical Design | Testing</p>
-                </article>
-
-                <article class="project-card">
-                    <h3>Micro-Drone Research</h3>
-                    <p>Research | Prototyping</p>
-                </article>
-
-            </div>
-        </section>
-
-        <section id="about">
-            <h2>About Me</h2>
-            <p>More about my background and interests coming soon.</p>
-        </section>
-
-        <section id="contact">
-            <h2>Let's Connect</h2>
-            <a href="https://www.linkedin.com/in/melissagonz">
-                LinkedIn
-            </a>
-        </section>
-
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Melissa Gonzalez</p>
-    </footer>
-
+<header class="site-header"><nav aria-label="Main navigation"><a class="brand" href="index.html">MG<span>.</span></a><div class="nav-links"><a href="index.html" aria-current="page">Home</a><a href="projects.html">Projects</a><a href="experience.html">Experience</a><a href="about.html">About</a><a href="beyond-engineering.html">Beyond Engineering</a><a href="contact.html">Contact</a></div></nav></header>
+<main id="main">
+<section class="hero wrap"><div><p class="eyebrow">Mechanical engineering · Design & manufacturing</p><h1>Hi, I'm Melissa.</h1><p class="lede">I enjoy turning ideas into tangible things, from CAD models and simulations to machined parts and working prototypes.</p><p>I'm a mechanical engineering senior at the University of Pennsylvania, also pursuing an accelerated master's in Design and Manufacturing.</p><div class="actions"><a class="button" href="projects.html">Explore my work</a><a class="button secondary" href="about.html">More about me</a></div></div><img class="portrait" src="assets/images/headshot.jpg" alt="Melissa Gonzalez"></section>
+<section class="wrap home-section"><div class="section-heading"><div><p class="eyebrow">A few favorites</p><h2>Featured projects</h2></div><a href="projects.html">All projects →</a></div>
+<div class="carousel" aria-label="Featured projects" aria-roledescription="carousel" tabindex="0">
+<article class="slide" ><a href="projects/stirling-engine.html"><img src="assets/images/stirling-engine.jpg" alt="Stirling Heat Engine"><div><p class="eyebrow">Machining · CAD/CAM</p><h3>Stirling Heat Engine</h3><p>An E.T.-inspired engine that reached approximately 872 RPM.</p><span class="arrow">View project →</span></div></a></article>
+<article class="slide" hidden><a href="projects/mini-van-pelt.html"><img src="assets/images/van-pelt.jpg" alt="Mini Van Pelt Library"><div><p class="eyebrow">Product design · Small-batch manufacturing</p><h3>Mini Van Pelt Library</h3><p>A campus landmark turned into a functional product: 16 units sold.</p><span class="arrow">View project →</span></div></a></article>
+<article class="slide" hidden><a href="projects/robot-car.html"><img src="assets/images/robot-car.jpg" alt="Autonomous Combat Robot"><div><p class="eyebrow">Mechatronics · Controls</p><h3>Autonomous Combat Robot</h3><p>Custom chassis, sensor feedback and autonomous competition behaviors.</p><span class="arrow">View project →</span></div></a></article>
+<article class="slide" hidden><a href="projects/wax-printer.html"><img src="assets/images/wax-printer.svg" alt="Wax 3D Printer"><div><p class="eyebrow">Senior design · In development</p><h3>Wax 3D Printer</h3><p>Developing a child-friendly tabletop wax printer.</p><span class="arrow">View project →</span></div></a></article>
+<article class="slide" hidden><a href="projects/wind-turbine.html"><img src="assets/images/wind-turbine.jpg" alt="Vertical Axis Wind Turbine"><div><p class="eyebrow">Fluid mechanics · Experimental testing</p><h3>Vertical Axis Wind Turbine</h3><p>Darrieus turbine design, wind tunnel tests and power analysis.</p><span class="arrow">View project →</span></div></a></article>
+<div class="carousel-controls"><button type="button" data-prev aria-label="Previous project">←</button><div class="dots" aria-label="Choose a project"></div><button type="button" data-next aria-label="Next project">→</button><button type="button" data-pause>Pause</button></div>
+</div></section>
+<section class="wrap home-section split"><div><p class="eyebrow">Beyond the classroom</p><h2>Engineer, maker, mentor.</h2><p>From leading Penn SHPE to crocheting and repairing bikes, I love making things and sharing what I learn.</p><a href="beyond-engineering.html">See what I make for fun →</a></div><div><p class="eyebrow">Currently building</p><h2>Wax 3D printer</h2><p>My senior design team is developing a child-friendly additive manufacturing system. Follow our progress as the design evolves.</p><a href="projects/wax-printer.html">Explore the ongoing project →</a></div></section>
+</main>
+<footer><span>Melissa Gonzalez · Engineering Portfolio</span><a href="contact.html">Get in touch</a></footer>
 </body>
 </html>
