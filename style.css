@@ -1,3 +1,6 @@
+/* Font Awesome Free icons, hosted with the portfolio. */
+@import url("assets/fontawesome/css/all.min.css");
+
 /* 1. Change these variables to personalize your entire website. */
 :root {
     --background: #f7f6f1;
@@ -24,7 +27,15 @@ p { margin: 0 0 1em; }
 .eyebrow { font-size: .74rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; color: var(--accent); }
 .lede { font-size: clamp(1.05rem, 2vw, 1.3rem); color: var(--muted); max-width: 65ch; }
 /* 2. Navigation */
-.site-header { border-bottom: 1px solid var(--line); }
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--background);
+    border-bottom: 1px solid var(--line);
+}
+/* Keep keyboard focus and anchor targets clear of the sticky navigation. */
+html { scroll-padding-top: 5rem; }
 nav { width: min(1220px, 92%); margin: auto; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1.1rem 0; }
 .brand { font: bold 2rem var(--heading-font); text-decoration: none; color: var(--text); }
 .brand span { color: var(--accent); }
@@ -38,7 +49,9 @@ nav { width: min(1220px, 92%); margin: auto; display: flex; justify-content: spa
 .button { display: inline-block; padding: .7rem 1.1rem; border: 1px solid var(--accent); border-radius: 5px; background: var(--accent); color: white; font-weight: 600; text-decoration: none; }
 .button.secondary { background: transparent; color: var(--accent); }
 .button:hover { filter: brightness(.9); }
+.icon-link { display: inline-flex; align-items: center; gap: .5rem; }
 .page-intro { padding-block: 4rem 2rem; }
+.page-intro .fa-gears { color: var(--accent); font-size: .55em; vertical-align: .1em; }
 .home-section { padding-block: 2rem 3rem; }
 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
@@ -86,6 +99,10 @@ figcaption { color: var(--muted); font-size: .85rem; margin-top: .5rem; }
 .timeline article { padding: 1.4rem 0; border-top: 1px solid var(--line); }
 footer { border-top: 1px solid var(--line); padding: 1.5rem 5%; display: flex; justify-content: space-between; gap: .75rem; flex-wrap: wrap; font-size: .86rem; color: var(--muted); }
 /* 7. Mobile and accessibility */
-@media(max-width: 850px) { .project-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } nav { align-items: flex-start; flex-direction: column; } }
+@media (max-width: 850px) {
+    .project-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    nav { align-items: flex-start; flex-direction: column; gap: .5rem; padding-block: .65rem; }
+    html { scroll-padding-top: 9rem; }
+}
 @media(max-width: 600px) { .hero, .split, .slide a, .project-grid, .media-grid { grid-template-columns: 1fr; } .hero { padding-block: 2.5rem; } .portrait { max-height: 320px; } .slide img { height: 230px; } .slide a > div { padding: 1.25rem; } .metrics { grid-template-columns: 1fr; } .section-heading { align-items: start; flex-direction: column; } .media-grid img { height: auto; max-height: 400px; } }
 @media(prefers-reduced-motion: reduce) { * { transition: none !important; } }

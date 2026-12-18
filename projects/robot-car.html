@@ -1,46 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Autonomous Combat Robot | Melissa Gonzalez</title>
-    <link rel="stylesheet" href="../style.css">
-    <script src="../script.js" defer></script>
-</head>
-<body>
-<header class="site-header"><nav aria-label="Main navigation"><a class="brand" href="../index.html">MG<span>.</span></a><div class="nav-links"><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">Projects</a><a href="../experience.html">Experience</a><a href="../about.html">About</a><a href="../beyond-engineering.html">Beyond Engineering</a><a href="../contact.html">Contact</a></div></nav></header>
-<main id="main">
-<article class="detail wrap">
-    <a class="back" href="../projects.html">← All projects</a>
-    <header class="project-heading"><p class="eyebrow">Mechatronics · Controls</p><h1>Autonomous Combat Robot</h1><p class="lede">An autonomous competition robot integrating mechanical design, embedded programming and closed-loop motor control.</p></header>
-    <div class="metrics"><div><strong>ESP32-S2</strong><span>Controller</span></div><div><strong>PID</strong><span>Speed control</span></div><div><strong>VL53L0X</strong><span>Distance sensors</span></div></div>
-    <figure><a href="../assets/images/robot-car.jpg" target="_blank" rel="noopener"><img src="../assets/images/robot-car.jpg" alt="Autonomous Combat Robot" loading="lazy"></a><figcaption>Autonomous Combat Robot</figcaption></figure>
-    <section class="detail-section"><h2>Mechanical design</h2>
-<p>The robot uses a four-walled laser-cut acrylic chassis with slot-and-tab interfaces and 3-inch corner standoffs. The ESP32-S2 coordinates sensing, dual-motor actuation and a servo-driven competition mechanism.</p><div class="media-grid">
-<figure><a href="../assets/images/robot-car-cad.jpg" target="_blank" rel="noopener"><img src="../assets/images/robot-car-cad.jpg" alt="SolidWorks chassis assembly" loading="lazy"></a><figcaption>SolidWorks chassis assembly</figcaption></figure>
-<figure><a href="../assets/images/robot-car-circuit.jpg" target="_blank" rel="noopener"><img src="../assets/images/robot-car-circuit.jpg" alt="Circuit schematic" loading="lazy"></a><figcaption>Circuit schematic</figcaption></figure>
-</div>
-</section><section class="detail-section"><h2>Engineering drawings</h2>
-<div class="media-grid">
-<figure><a href="../assets/images/robot-drawing-top.jpg" target="_blank" rel="noopener"><img src="../assets/images/robot-drawing-top.jpg" alt="Top plate drawing" loading="lazy"></a><figcaption>Top plate drawing</figcaption></figure>
-<figure><a href="../assets/images/robot-drawing-base.jpg" target="_blank" rel="noopener"><img src="../assets/images/robot-drawing-base.jpg" alt="Base plate drawing" loading="lazy"></a><figcaption>Base plate drawing</figcaption></figure>
-<figure><a href="../assets/images/robot-drawing-side.jpg" target="_blank" rel="noopener"><img src="../assets/images/robot-drawing-side.jpg" alt="Side panel drawing" loading="lazy"></a><figcaption>Side panel drawing</figcaption></figure>
-<figure><a href="../assets/images/robot-drawing-bottom.jpg" target="_blank" rel="noopener"><img src="../assets/images/robot-drawing-bottom.jpg" alt="Additional chassis drawing" loading="lazy"></a><figcaption>Additional chassis drawing</figcaption></figure>
-</div>
-</section><section class="detail-section"><h2>Controls and electronics</h2>
-<p>I developed a closed-loop PID speed control system with hardware interrupts and encoder feedback. VL53L0X time-of-flight sensors on a shared I2C bus enabled wall-following and obstacle avoidance. A 12 V LiPo battery and 5 V regulator supplied motor and logic power.</p><!-- Paste your real YouTube video ID in data-video-id below. Example: ABCdef12345 -->
-<div class="video-slot" data-video-id="Jzc4W9b_qLw" data-video-title="Car wall follow">
-    <p><strong>Car wall follow</strong><br>Demonstration video coming soon.</p>
-</div>
-</section><section class="detail-section"><h2>Competition demonstration</h2>
-<p>The robot demonstrated autonomous ramp climbing and high- and low-tower capture in the competition arena.</p><!-- Paste your real YouTube video ID in data-video-id below. Example: ABCdef12345 -->
-<div class="video-slot" data-video-id="DI5nHKxCnX4" data-video-title="Autonomous low tower capture">
-    <p><strong>Autonomous low tower capture</strong><br>Demonstration video coming soon.</p>
-</div>
-</section>
-    <div class="end-link"><a class="button" href="../projects.html">Explore more projects</a></div>
-</article>
-</main>
-<footer><span>Melissa Gonzalez · Engineering Portfolio</span><a href="../contact.html">Get in touch</a></footer>
-</body>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Autonomous Combat Robot | Melissa Gonzalez</title>
+        <link rel="stylesheet" href="../style.css">
+        <script src="../script.js" defer></script>
+    </head>
+    <body>
+        <header class="site-header">
+            <nav aria-label="Main navigation">
+                <a class="brand" href="../index.html">MG<span>.</span></a>
+                <div class="nav-links">
+                    <a href="../index.html">Home</a>
+                    <a href="../projects.html" aria-current="page">Projects</a>
+                    <a href="../experience.html">Experience</a>
+                    <a href="../about.html">About</a>
+                    <a href="../beyond-engineering.html">Beyond Engineering</a>
+                    <a href="../contact.html">Contact</a>
+                </div>
+            </nav>
+        </header>
+
+        <main id="main">
+            <article class="detail wrap">
+                <a class="back" href="../projects.html">← All projects</a>
+
+                <header class="project-heading">
+                    <p class="eyebrow">Mechatronics · Controls</p>
+                    <h1>Autonomous Combat Robot</h1>
+                    <p class="lede">
+                        This project challenged me to bring mechanical design, embedded programming, and
+                        feedback control together in an autonomous competition robot. The system used an
+                        ESP32-S2 microcontroller to coordinate sensing, motor actuation, and a servo-driven
+                        competition mechanism.
+                    </p>
+                </header>
+
+                <div class="metrics">
+                    <div>
+                        <strong>ESP32-S2</strong>
+                        <span>Controller</span>
+                    </div>
+                    <div>
+                        <strong>PID</strong>
+                        <span>Speed control</span>
+                    </div>
+                    <div>
+                        <strong>VL53L0X</strong>
+                        <span>Distance sensors</span>
+                    </div>
+                </div>
+                <figure>
+                    <a href="../assets/images/robot-car.jpg" target="_blank" rel="noopener">
+                        <img src="../assets/images/robot-car.jpg" alt="Autonomous Combat Robot" loading="lazy">
+                    </a>
+                    <figcaption>Autonomous Combat Robot</figcaption>
+                </figure>
+
+                <section class="detail-section">
+                    <h2>Mechanical design</h2>
+                    <p>
+                        I designed a four-walled, laser-cut acrylic chassis in SolidWorks using a slot-and-tab
+                        interface. Three-inch corner standoffs reinforced the assembly, while the chassis housed
+                        the motors, electronics, and sensors required for autonomous operation.
+                    </p>
+                    <div class="media-grid">
+                        <figure>
+                            <a href="../assets/images/robot-car-cad.jpg" target="_blank" rel="noopener">
+                                <img src="../assets/images/robot-car-cad.jpg" alt="SolidWorks chassis assembly" loading="lazy">
+                            </a>
+                            <figcaption>SolidWorks chassis assembly</figcaption>
+                        </figure>
+                        <figure>
+                            <a href="../assets/images/robot-car-circuit.jpg" target="_blank" rel="noopener">
+                                <img src="../assets/images/robot-car-circuit.jpg" alt="Circuit schematic" loading="lazy">
+                            </a>
+                            <figcaption>Circuit schematic</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <section class="detail-section">
+                    <h2>Engineering drawings</h2>
+                    <p>
+                        I created engineering drawings for the chassis panels to communicate component geometry
+                        and fabrication requirements.
+                    </p>
+                    <div class="media-grid">
+                        <figure>
+                            <a href="../assets/images/robot-drawing-top.jpg" target="_blank" rel="noopener">
+                                <img src="../assets/images/robot-drawing-top.jpg" alt="Top plate drawing" loading="lazy">
+                            </a>
+                            <figcaption>Top plate drawing</figcaption>
+                        </figure>
+                        <figure>
+                            <a href="../assets/images/robot-drawing-base.jpg" target="_blank" rel="noopener">
+                                <img src="../assets/images/robot-drawing-base.jpg" alt="Base plate drawing" loading="lazy">
+                            </a>
+                            <figcaption>Base plate drawing</figcaption>
+                        </figure>
+                        <figure>
+                            <a href="../assets/images/robot-drawing-side.jpg" target="_blank" rel="noopener">
+                                <img src="../assets/images/robot-drawing-side.jpg" alt="Side panel drawing" loading="lazy">
+                            </a>
+                            <figcaption>Side panel drawing</figcaption>
+                        </figure>
+                        <figure>
+                            <a href="../assets/images/robot-drawing-bottom.jpg" target="_blank" rel="noopener">
+                                <img src="../assets/images/robot-drawing-bottom.jpg" alt="Additional chassis drawing" loading="lazy">
+                            </a>
+                            <figcaption>Additional chassis drawing</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <section class="detail-section">
+                    <h2>Controls and electronics</h2>
+                    <p>
+                        I developed a closed-loop PID speed controller using encoder feedback and hardware
+                        interrupts to regulate motor RPM. VL53L0X time-of-flight sensors communicated over a
+                        shared I2C bus and enabled wall-following and obstacle avoidance. A 12 V LiPo battery
+                        and a 5 V voltage regulator supplied power to the motors and logic electronics.
+                    </p>
+                    <div class="video-slot" data-video-id="Jzc4W9b_qLw" data-video-title="Car wall follow">
+                        <p><strong>Car wall follow</strong><br>Demonstration video coming soon.</p>
+                    </div>
+                </section>
+
+                <section class="detail-section">
+                    <h2>Competition demonstration</h2>
+                    <p>
+                        During the competition, the robot demonstrated autonomous ramp climbing and high- and
+                        low-tower capture. This project helped me connect mechanical packaging, electronics, and
+                        software into a functional system rather than treating each subsystem independently.
+                    </p>
+                    <div class="video-slot" data-video-id="DI5nHKxCnX4" data-video-title="Autonomous low tower capture">
+                        <p><strong>Autonomous low tower capture</strong><br>Demonstration video coming soon.</p>
+                    </div>
+                </section>
+
+                <div class="end-link">
+                    <a class="button" href="../projects.html">Explore more projects</a>
+                </div>
+            </article>
+        </main>
+
+        <footer>
+            <span>Melissa Gonzalez · Engineering Portfolio</span>
+            <a href="../contact.html">Get in touch</a>
+        </footer>
+    </body>
 </html>
