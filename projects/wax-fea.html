@@ -87,15 +87,14 @@
                 <section class="detail-section">
                     <h2>Modeling the same reservoir in 2D and 3D</h2>
                     <p>
-                        Because the reservoir is symmetric around its vertical axis, we could represent it
-                        in 2D with a single cross-section. For the 3D model, we imported the CAD assembly
-                        into COMSOL and used smaller mesh elements around the tapered nozzle to capture
-                        its narrow geometry.
+                        The reservoir’s rotational symmetry let us use a single cross-section for the
+                        2D model. I focused on the 3D model, exporting our SolidWorks assembly as a
+                        STEP file and importing it into COMSOL.
                     </p>
                     <p>
-                        As wax melts, it absorbs energy even when its temperature changes very little.
-                        We accounted for that energy by varying the wax’s effective heat capacity with
-                        temperature.
+                        I caught a scale error on import. COMSOL was reading the dimensions in meters,
+                        so I switched the import units to inches to match the design. I then set the
+                        thermal boundary conditions and defined the wax’s material properties.
                     </p>
                     <div class="media-grid">
                         <figure>
@@ -116,17 +115,22 @@
                 </section>
 
                 <section class="detail-section">
+                    <h2>Estimating the melt fraction</h2>
+                    <p>
+                        Our COMSOL setup couldn’t show the boundary between solid and liquid wax
+                        directly. We represented the energy absorbed during melting as a peak in
+                        effective heat capacity. We plotted that peak alongside our estimate of
+                        how much of the wax was liquid.
+                    </p>
+                </section>
+
+                <section class="detail-section">
                     <h2>What a wall sensor could miss</h2>
                     <p>
-                        The temperature map showed me how much a single reading can leave out. Even as
-                        the wax near the casing warmed up, the center stayed cooler. The simulation
-                        left one practical question open. When would the wax flow consistently through
-                        the nozzle?
-                    </p>
-                    <p>
-                        To establish a warm-up time, I’d measure temperatures at the wall and near the
-                        nozzle on the physical printer while recording wax flow. Repeating that test
-                        would show whether the same wall temperature reliably predicts steady extrusion.
+                        In the simulation, wax near the wall warmed up while the center stayed cooler.
+                        To find out when the printer can extrude wax consistently, I’d measure the
+                        wall and nozzle temperatures during repeated warm-up tests and record when
+                        steady flow begins.
                     </p>
                     <a class="button secondary" href="wax-printer.html">Back to wax 3D printer →</a>
                 </section>

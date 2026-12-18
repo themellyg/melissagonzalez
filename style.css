@@ -7,6 +7,7 @@
     --text: #223a30;
     --muted: #52655b;
     --accent: #42674f;
+    --burnt-orange: #85421f;
     --card: #ffffff;
     --line: #d9ded5;
     --heading-font: Georgia, 'Times New Roman', serif;
@@ -28,6 +29,7 @@ h3 { font-size: 1.55rem; }
 p { margin: 0 0 1em; }
 .wrap { width: min(1120px, 90%); margin-inline: auto; }
 .eyebrow { font-size: .74rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; color: var(--accent); }
+:is(.hero, .page-intro, .project-heading, .section-heading) .eyebrow { color: var(--burnt-orange); }
 .lede { font-size: clamp(1.05rem, 2vw, 1.3rem); color: var(--muted); max-width: 65ch; }
 /* 2. Navigation */
 .site-header {
@@ -41,10 +43,11 @@ p { margin: 0 0 1em; }
 html { scroll-padding-top: 5rem; }
 nav { width: min(1220px, 92%); margin: auto; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1.1rem 0; }
 .brand { font: bold 2rem var(--heading-font); text-decoration: none; color: var(--text); }
-.brand span { color: var(--accent); }
+.brand span { color: var(--burnt-orange); }
 .nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem 1.4rem; }
 .nav-links a { text-decoration: none; color: var(--text); font-size: .9rem; }
 .nav-links a:hover, .nav-links a[aria-current="page"] { text-decoration: underline; }
+.nav-links a[aria-current="page"] { text-decoration-color: var(--burnt-orange); }
 .nav-links .button { padding: .35rem .95rem; color: white; }
 /* 3. Home, page headers and buttons */
 .hero { display: grid; grid-template-columns: 1.3fr .7fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; padding-block: 5rem; }
@@ -122,7 +125,31 @@ img.wax-components { object-fit: cover; object-position: center bottom; }
 .video-slot p { margin: 0; }
 .video-slot iframe { display: block; width: 100%; aspect-ratio: 16/9; border: 0; margin-top: .6rem; }
 .end-link { margin-top: 1.5rem; }
-.timeline article { padding: 1.4rem 0; border-top: 1px solid var(--line); }
+/* Experience marks are decorative. Each heading already names the organization. */
+.timeline article {
+    --mark-size: clamp(1.5rem, 3vw, 2rem);
+    --mark-space: calc(var(--mark-size) + .8rem);
+    padding: 1.4rem 0 1.4rem var(--mark-space);
+    border-top: 1px solid var(--line);
+}
+.timeline h2 { position: relative; }
+.timeline h2::before {
+    content: "";
+    position: absolute;
+    left: calc(-1 * var(--mark-space));
+    top: .56em;
+    transform: translateY(-50%);
+    width: var(--mark-size);
+    height: var(--mark-size);
+    background: center / contain no-repeat;
+}
+.timeline .repligen h2::before { background-image: url("assets/images/organizations/repligen.svg"); }
+.timeline .shpe h2::before { background-image: url("assets/images/organizations/shpe.png"); }
+/* Penn's 60 × 67 shield is centered on a 200 × 150 transparent canvas. */
+.timeline .penn h2::before {
+    background-image: url("assets/images/organizations/penn-shield.png");
+    background-size: 275% auto;
+}
 footer { border-top: 1px solid var(--line); padding: 1.5rem 5%; display: flex; justify-content: space-between; gap: .75rem; flex-wrap: wrap; font-size: .86rem; color: var(--muted); }
 /* 7. Mobile and accessibility */
 @media (max-width: 850px) {
