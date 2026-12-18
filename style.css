@@ -16,7 +16,10 @@
 body { margin: 0; background: var(--background); color: var(--text); font: 16px/1.65 var(--body-font); }
 [hidden] { display: none !important; }
 a { color: var(--accent); text-underline-offset: 4px; }
-a:focus-visible, button:focus-visible, .carousel:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+a:focus-visible, button:focus-visible, .carousel:focus-visible, #contact:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
 img { display: block; max-width: 100%; height: auto; }
 h1, h2, h3 { font-family: var(--heading-font); font-weight: 500; line-height: 1.12; margin: 0 0 .5em; }
 h1 { font-size: clamp(2.7rem, 6vw, 5rem); letter-spacing: -.045em; }
@@ -39,9 +42,10 @@ html { scroll-padding-top: 5rem; }
 nav { width: min(1220px, 92%); margin: auto; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1.1rem 0; }
 .brand { font: bold 2rem var(--heading-font); text-decoration: none; color: var(--text); }
 .brand span { color: var(--accent); }
-.nav-links { display: flex; flex-wrap: wrap; gap: .65rem 1.4rem; }
+.nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem 1.4rem; }
 .nav-links a { text-decoration: none; color: var(--text); font-size: .9rem; }
 .nav-links a:hover, .nav-links a[aria-current="page"] { text-decoration: underline; }
+.nav-links .button { padding: .35rem .95rem; color: white; }
 /* 3. Home, page headers and buttons */
 .hero { display: grid; grid-template-columns: 1.3fr .7fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; padding-block: 5rem; }
 .portrait { width: 100%; max-height: 420px; object-fit: contain; background: white; border-radius: 12px; }
@@ -87,6 +91,28 @@ figure img { width: 100%; max-height: 500px; object-fit: contain; border-radius:
 figcaption { color: var(--muted); font-size: .85rem; margin-top: .5rem; }
 .media-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; margin-top: 1rem; }
 .media-grid img { height: 285px; object-fit: contain; }
+img.wax-components { object-fit: cover; object-position: center bottom; }
+.wax-printer-parts img { height: auto; aspect-ratio: 16 / 10; }
+/* Frame the COMSOL plot (1200 × 750 at x=1724, y=572) inside the 2940 × 1912 screenshot. */
+.fea-plot {
+    display: block;
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 16 / 10;
+    width: 100%;
+}
+.fea-result { max-width: 800px; margin-inline: auto; }
+.fea-result .fea-plot { border-radius: 8px; }
+.fea-plot img {
+    position: absolute;
+    left: -143.667%;
+    top: -76.267%;
+    width: 245%;
+    height: auto;
+    max-width: none;
+    max-height: none;
+    aspect-ratio: auto;
+}
 .metrics { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .75rem; margin: 0 0 1.5rem; }
 .metrics div { border: 1px solid var(--line); border-radius: 8px; padding: 1rem; background: var(--card); }
 .metrics strong, .metrics span { display: block; overflow-wrap: anywhere; }

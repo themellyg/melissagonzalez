@@ -17,7 +17,7 @@
                     <a href="../experience.html">Experience</a>
                     <a href="../about.html">About</a>
                     <a href="../beyond-engineering.html">Beyond Engineering</a>
-                    <a href="../contact.html">Contact</a>
+                    <a class="button" href="../about.html#contact">Contact</a>
                 </div>
             </nav>
         </header>
@@ -30,10 +30,9 @@
                     <p class="eyebrow">Machining · CAD/CAM</p>
                     <h1>Stirling Heat Engine</h1>
                     <p class="lede">
-                        For my Machine Design and Manufacturing course, I spent a semester designing, machining,
-                        and assembling a Stirling heat engine. I wanted to give the engine a personal touch, so
-                        I drew inspiration from the scene of Elliott and E.T. riding a bicycle. The final engine
-                        reached approximately 872 RPM during its demonstration.
+                        I spent a semester designing, machining, and assembling a working Stirling engine. The
+                        flywheel doubles as a bicycle wheel in a silhouette inspired by Elliott and E.T. flying across
+                        the sky.
                     </p>
                 </header>
 
@@ -51,27 +50,25 @@
                         <span>CAM</span>
                     </div>
                 </div>
-                <figure>
-                    <a href="../assets/images/stirling-engine.jpg" target="_blank" rel="noopener">
-                        <img src="../assets/images/stirling-engine.jpg" alt="Stirling Heat Engine" loading="lazy">
-                    </a>
-                    <figcaption>Stirling Heat Engine</figcaption>
-                </figure>
 
                 <section class="detail-section">
                     <h2>Design and CAD</h2>
                     <p>
-                        I modeled the engine components in SolidWorks using a combination of required dimensions
-                        and open-ended design features. To capture the shape of the bicycle scene, I traced an
-                        imported image using splines to create a custom bedplate. I chose a stained wooden base
-                        to complement the machined metal components.
+                        I traced the bicycle scene with splines in SolidWorks to shape the bedplate that holds the
+                        engine together. I mounted the machined parts on a wooden base that I stained.
                     </p>
                     <div class="media-grid">
                         <figure>
-                            <a href="../assets/images/stirling-render.jpg" target="_blank" rel="noopener">
-                                <img src="../assets/images/stirling-render.jpg" alt="Initial SolidWorks Visualize render" loading="lazy">
+                            <a href="../assets/images/stirling-isometric.png" target="_blank" rel="noopener">
+                                <img src="../assets/images/stirling-isometric.png" alt="Isometric render of the cylinder, flywheel, and bedplate on a wooden base" loading="lazy">
                             </a>
-                            <figcaption>Initial SolidWorks Visualize render</figcaption>
+                            <figcaption>Engine assembly in SolidWorks Visualize</figcaption>
+                        </figure>
+                        <figure>
+                            <a href="../assets/images/stirling-profile.png" target="_blank" rel="noopener">
+                                <img src="../assets/images/stirling-profile.png" alt="Side render showing how the flywheel fits into the bicycle silhouette" loading="lazy">
+                            </a>
+                            <figcaption>Bicycle silhouette in profile</figcaption>
                         </figure>
                     </div>
                 </section>
@@ -79,59 +76,57 @@
                 <section class="detail-section">
                     <h2>CNC milling and Mastercam</h2>
                     <p>
-                        I machined the piston flange using conversational programming on a CNC mill. For the
-                        mounting block, I generated toolpaths and G-code in Mastercam for pocketing and
-                        edge-radius features. I also drilled and manually tapped holes, gaining experience with
-                        multiple machining operations and translating CAD geometry into physical parts.
+                        I programmed the CNC mill directly to cut the piston flange. For the mounting block, I used
+                        Mastercam to generate G-code for the pocket and rounded edges, then drilled and hand-tapped
+                        the holes.
                     </p>
                     <div class="media-grid">
                         <figure>
                             <a href="../assets/images/stirling-flange.jpg" target="_blank" rel="noopener">
-                                <img src="../assets/images/stirling-flange.jpg" alt="Machined piston flange" loading="lazy">
+                                <img src="../assets/images/stirling-flange.jpg" alt="Brass flange with a central opening and two mounting holes" loading="lazy">
                             </a>
-                            <figcaption>Machined piston flange</figcaption>
+                            <figcaption>CNC-milled piston flange</figcaption>
                         </figure>
                         <figure>
                             <a href="../assets/images/stirling-mount.jpg" target="_blank" rel="noopener">
-                                <img src="../assets/images/stirling-mount.jpg" alt="Machined mounting block" loading="lazy">
+                                <img src="../assets/images/stirling-mount.jpg" alt="Machined block with a circular pocket and drilled holes" loading="lazy">
                             </a>
-                            <figcaption>Machined mounting block</figcaption>
+                            <figcaption>Mounting block with hand-tapped holes</figcaption>
                         </figure>
                     </div>
-                    <div class="video-slot short-video" data-video-id="oUwz1Q1VVdU" data-video-title="Conversational programming on CNC mill">
-                        <p><strong>Conversational programming on CNC mill</strong><br>Demonstration video coming soon.</p>
+                    <div class="video-slot short-video" data-video-id="oUwz1Q1VVdU" data-video-title="Conversational programming on the CNC mill">
+                        <p><strong>Conversational programming on the CNC mill</strong><br>Demonstration video coming soon.</p>
                     </div>
-                    <div class="video-slot short-video" data-video-id="W4AjBNERE_8" data-video-title="Mounting block Mastercam milling">
-                        <p><strong>Mounting block Mastercam milling</strong><br>Demonstration video coming soon.</p>
+                    <div class="video-slot short-video" data-video-id="W4AjBNERE_8" data-video-title="Milling the mounting block with Mastercam toolpaths">
+                        <p><strong>Milling the mounting block with Mastercam toolpaths</strong><br>Demonstration video coming soon.</p>
                     </div>
                 </section>
 
                 <section class="detail-section">
                     <h2>Turning and finishing</h2>
                     <p>
-                        I used a lathe to turn components to multiple diameters, drill and ream internal bores,
-                        and cut external threads. Some parts required both mill and lathe operations, including
-                        slotting, drilling, and machining rounded edges. These processes helped me understand
-                        how geometry influences manufacturing decisions and operation sequencing.
+                        I turned the first part to three diameters, drilled the bore with a 23/64-inch bit, and
+                        finished it with a 0.3740-inch reamer. The rod fork took both machines. I milled the slot and
+                        rounded the end, then moved to the lathe to turn, drill, and tap the other end.
                     </p>
                     <div class="media-grid">
                         <figure>
                             <a href="../assets/images/stirling-part-1.jpg" target="_blank" rel="noopener">
-                                <img src="../assets/images/stirling-part-1.jpg" alt="Turned component with reamed bore" loading="lazy">
+                                <img src="../assets/images/stirling-part-1.jpg" alt="Stepped cylindrical part with a smooth internal bore" loading="lazy">
                             </a>
-                            <figcaption>Turned component with reamed bore</figcaption>
+                            <figcaption>Drilled and reamed bore</figcaption>
                         </figure>
                         <figure>
                             <a href="../assets/images/stirling-part-2.jpg" target="_blank" rel="noopener">
-                                <img src="../assets/images/stirling-part-2.jpg" alt="Turned and threaded component" loading="lazy">
+                                <img src="../assets/images/stirling-part-2.jpg" alt="Turned rod with a threaded tip" loading="lazy">
                             </a>
-                            <figcaption>Turned and threaded component</figcaption>
+                            <figcaption>Four turned diameters and an external thread</figcaption>
                         </figure>
                         <figure>
                             <a href="../assets/images/stirling-part-3.jpg" target="_blank" rel="noopener">
-                                <img src="../assets/images/stirling-part-3.jpg" alt="Slotted and machined component" loading="lazy">
+                                <img src="../assets/images/stirling-part-3.jpg" alt="Rounded fork with a slot and a pin hole" loading="lazy">
                             </a>
-                            <figcaption>Slotted and machined component</figcaption>
+                            <figcaption>Rod fork with a milled slot</figcaption>
                         </figure>
                     </div>
                 </section>
@@ -139,22 +134,20 @@
                 <section class="detail-section">
                     <h2>Final performance</h2>
                     <p>
-                        After machining and assembling the engine, I tested it during the final course
-                        demonstration, where it reached approximately 872 RPM. This project brought together
-                        CAD, CAM, manual and CNC machining, and assembly in a single working mechanism.
+                        My finished engine reached about 872 RPM during the final demonstration.
                     </p>
                     <div class="media-grid">
                         <figure>
                             <a href="../assets/images/stirling-engine.jpg" target="_blank" rel="noopener">
-                                <img src="../assets/images/stirling-engine.jpg" alt="Front of the finished engine" loading="lazy">
+                                <img src="../assets/images/stirling-engine.jpg" alt="Finished engine with the flywheel forming one of the bicycle wheels" loading="lazy">
                             </a>
-                            <figcaption>Front of the finished engine</figcaption>
+                            <figcaption>Flywheel side</figcaption>
                         </figure>
                         <figure>
                             <a href="../assets/images/stirling-back.jpg" target="_blank" rel="noopener">
-                                <img src="../assets/images/stirling-back.jpg" alt="Back of the finished engine" loading="lazy">
+                                <img src="../assets/images/stirling-back.jpg" alt="Reverse view of the engine showing the cylinder and linkage" loading="lazy">
                             </a>
-                            <figcaption>Back of the finished engine</figcaption>
+                            <figcaption>Cylinder side</figcaption>
                         </figure>
                     </div>
                 </section>
@@ -167,7 +160,7 @@
 
         <footer>
             <span>Melissa Gonzalez · Engineering Portfolio</span>
-            <a href="../contact.html">Get in touch</a>
+            <a href="../about.html#contact">Get in touch</a>
         </footer>
     </body>
 </html>

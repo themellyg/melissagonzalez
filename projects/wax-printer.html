@@ -17,7 +17,7 @@
                     <a href="../experience.html">Experience</a>
                     <a href="../about.html">About</a>
                     <a href="../beyond-engineering.html">Beyond Engineering</a>
-                    <a href="../contact.html">Contact</a>
+                    <a class="button" href="../about.html#contact">Contact</a>
                 </div>
             </nav>
         </header>
@@ -27,76 +27,50 @@
                 <a class="back" href="../projects.html">← All projects</a>
 
                 <header class="project-heading">
-                    <p class="eyebrow">Senior design · In development</p>
+                    <p class="eyebrow">Senior design · Prototype in development</p>
                     <h1>Wax 3D Printer</h1>
                     <p class="lede">
-                        For our senior design capstone, my team is developing a tabletop 3D printer that uses
-                        wax as its printing material. Our goal is to create a more approachable digital
-                        fabrication experience for children, with safety and usability as central design
-                        requirements.
+                        My team of four is developing a tabletop printer that turns students’ Tinkercad
+                        designs into objects they can hold. We chose soy wax so elementary classrooms
+                        could reuse the material for the next project.
                     </p>
                 </header>
 
-                <div class="metrics">
-                    <div>
-                        <strong>In development</strong>
-                        <span>Project status</span>
-                    </div>
-                    <div>
-                        <strong>Team project</strong>
-                        <span>Senior design</span>
-                    </div>
-                    <div>
-                        <strong>Wax</strong>
-                        <span>Printing material</span>
-                    </div>
-                </div>
-                <figure>
-                    <a href="../assets/images/wax-printer.svg" target="_blank" rel="noopener">
-                        <img src="../assets/images/wax-printer.svg" alt="Wax 3D Printer" loading="lazy">
-                    </a>
-                    <figcaption>Wax 3D Printer</figcaption>
-                </figure>
-
                 <section class="detail-section">
-                    <h2>Project goals</h2>
+                    <h2>How the printer works</h2>
                     <p>
-                        We are investigating how children can participate in the design and making process
-                        rather than only consuming technology passively. Our concept incorporates controlled wax
-                        heating, a non-drip extrusion nozzle, a cooled build surface, and an enclosure designed
-                        with safety in mind. These features are development goals that still require testing and
-                        validation.
+                        Our design works like a heated syringe. A motorized piston pushes melted wax
+                        through a nozzle. The wax cools and hardens layer by layer.
+                    </p>
+                    <div class="media-grid wax-printer-parts">
+                        <figure>
+                            <a href="../assets/images/wax-printer-components.jpg" target="_blank" rel="noopener">
+                                <img class="wax-components" src="../assets/images/wax-printer-components.jpg"
+                                     alt="Linear actuator beside the prototype wax chamber and nozzle">
+                            </a>
+                            <figcaption>Motorized actuator (left) and wax chamber (right)</figcaption>
+                        </figure>
+                        <figure>
+                            <a href="../assets/images/wax-printer-cutaway.png" target="_blank" rel="noopener">
+                                <img src="../assets/images/wax-printer-cutaway.png"
+                                     alt="CAD cross-section showing the piston inside the chamber above the tapered nozzle">
+                            </a>
+                            <figcaption>CAD cutaway of the piston inside the chamber</figcaption>
+                        </figure>
+                    </div>
+                    <p>
+                        In our tilted-plate test, wax flowed much faster at 45&nbsp;°C than at 40&nbsp;°C.
+                        That small temperature change could make it harder to print even layers.
                     </p>
                 </section>
 
                 <section class="detail-section">
-                    <h2>Design and development</h2>
+                    <h2>My role</h2>
                     <p>
-                        We are evaluating the motion system, extrusion mechanism, temperature control, build
-                        surface, and enclosure as interconnected subsystems. Our development process focuses on
-                        balancing printing performance with ease of use, manufacturability, and cost.
-                    </p>
-                    <!-- Add approved CAD and prototype photos in assets/images, then insert figure markup here. -->
-                </section>
-
-                <section class="detail-section">
-                    <h2>Thermal analysis</h2>
-                    <p>
-                        My work includes investigating wax heating and melting in the reservoir using COMSOL
-                        Multiphysics. The simulation helps us understand how temperature and melt fraction
-                        evolve over time and can inform our heating strategy. See my separate thermal FEA case
-                        study for a closer look at the modeling process.
+                        I work with teachers and caregivers on classroom safety, including how to keep
+                        hot and moving parts out of reach. A teammate and I also modeled wax heating in COMSOL.
                     </p>
                     <a class="button secondary" href="wax-fea.html">Read the thermal FEA case study →</a>
-                </section>
-
-                <section class="detail-section">
-                    <h2>Next steps</h2>
-                    <p>
-                        Our next steps include refining the prototype, evaluating thermal and extrusion
-                        performance, and testing the system against our design requirements. I'll continue
-                        updating this page as the project progresses.
-                    </p>
                 </section>
 
                 <div class="end-link">
@@ -107,7 +81,7 @@
 
         <footer>
             <span>Melissa Gonzalez · Engineering Portfolio</span>
-            <a href="../contact.html">Get in touch</a>
+            <a href="../about.html#contact">Get in touch</a>
         </footer>
     </body>
 </html>

@@ -17,7 +17,7 @@
                     <a href="../experience.html">Experience</a>
                     <a href="../about.html">About</a>
                     <a href="../beyond-engineering.html">Beyond Engineering</a>
-                    <a href="../contact.html">Contact</a>
+                    <a class="button" href="../about.html#contact">Contact</a>
                 </div>
             </nav>
         </header>
@@ -30,9 +30,8 @@
                     <p class="eyebrow">Mechatronics · Creative design</p>
                     <h1>Controllable Robot Arm</h1>
                     <p class="lede">
-                        For an open-ended mechatronics assignment, I designed a two-degree-of-freedom robotic
-                        mechanism inspired by Marina, my favorite Animal Crossing character. I wanted to make
-                        the project playful while still meeting the technical requirements of the assignment.
+                        I built a robot based on Marina, my favorite Animal Crossing character. Two micro servos let
+                        me move her arm and hand independently.
                     </p>
                 </header>
 
@@ -51,25 +50,30 @@
                     </div>
                 </div>
                 <figure>
-                    <a href="../assets/images/robot-arm.svg" target="_blank" rel="noopener">
-                        <img src="../assets/images/robot-arm.svg" alt="Controllable Robot Arm" loading="lazy">
+                    <a href="../assets/images/robot-arm-body.png" target="_blank" rel="noopener">
+                        <img src="../assets/images/robot-arm-body.png" alt="Dimensioned outline of Marina showing the opening for the arm servo" loading="lazy">
                     </a>
-                    <figcaption>Controllable Robot Arm</figcaption>
+                    <figcaption>My SolidWorks drawing of Marina’s body</figcaption>
                 </figure>
 
                 <section class="detail-section">
                     <h2>Design and electronics</h2>
                     <p>
-                        Over two weeks, I designed, prototyped, and assembled the robot using two micro servos.
-                        I modeled its arm, hand, and body in SolidWorks, considering how the servos would fit
-                        securely within the geometry.
+                        I modeled Marina’s body, arm, and hand in SolidWorks, sizing the openings to fit the servos. I
+                        designed, prototyped, and assembled the robot in two weeks.
                     </p>
                     <div class="media-grid">
                         <figure>
                             <a href="../assets/images/robot-arm-circuit.jpg" target="_blank" rel="noopener">
-                                <img src="../assets/images/robot-arm-circuit.jpg" alt="ATmega32U4 and servo circuit schematic" loading="lazy">
+                                <img src="../assets/images/robot-arm-circuit.jpg" alt="Circuit diagram connecting the arm and hand potentiometers to the ATmega32U4 and two micro servos" loading="lazy">
                             </a>
-                            <figcaption>ATmega32U4 and servo circuit schematic</figcaption>
+                            <figcaption>Two potentiometers control two servos</figcaption>
+                        </figure>
+                        <figure>
+                            <a href="../assets/images/robot-arm-hand.png" target="_blank" rel="noopener">
+                                <img src="../assets/images/robot-arm-hand.png" alt="SolidWorks drawing of the curved arm and hand with their mounting holes" loading="lazy">
+                            </a>
+                            <figcaption>Arm and hand dimensions</figcaption>
                         </figure>
                     </div>
                 </section>
@@ -77,13 +81,11 @@
                 <section class="detail-section">
                     <h2>Programming and demonstration</h2>
                     <p>
-                        I programmed an ATmega32U4 microcontroller to translate potentiometer inputs into
-                        position commands for the servos, allowing the user to control the mechanism. The
-                        project combined CAD, electronics, and embedded programming in a design that reflected
-                        one of my personal interests.
+                        I programmed the ATmega32U4 to read two potentiometers. Turning one controls the position of
+                        the arm, and turning the other moves the hand.
                     </p>
-                    <div class="video-slot" data-video-id="lIaezRHdDVo" data-video-title="Waldo robot dancing">
-                        <p><strong>Waldo robot dancing</strong><br>Demonstration video coming soon.</p>
+                    <div class="video-slot" data-video-id="lIaezRHdDVo" data-video-title="Moving Marina’s arm and hand">
+                        <p><strong>Moving Marina’s arm and hand</strong><br>Demonstration video coming soon.</p>
                     </div>
                 </section>
 
@@ -95,7 +97,7 @@
 
         <footer>
             <span>Melissa Gonzalez · Engineering Portfolio</span>
-            <a href="../contact.html">Get in touch</a>
+            <a href="../about.html#contact">Get in touch</a>
         </footer>
     </body>
 </html>

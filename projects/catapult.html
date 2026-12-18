@@ -17,7 +17,7 @@
                     <a href="../experience.html">Experience</a>
                     <a href="../about.html">About</a>
                     <a href="../beyond-engineering.html">Beyond Engineering</a>
-                    <a href="../contact.html">Contact</a>
+                    <a class="button" href="../about.html#contact">Contact</a>
                 </div>
             </nav>
         </header>
@@ -30,9 +30,8 @@
                     <p class="eyebrow">Dynamics · Computational modeling</p>
                     <h1>Catapult Design Competition</h1>
                     <p class="lede">
-                        In this team-based design competition, we developed a variable-launch device and used
-                        computational modeling to predict projectile motion. The challenge specified a maximum
-                        range of 5 m and a peak trajectory height of 2 m.
+                        My team of three built an adjustable catapult for a competition. The design targets were a
+                        maximum range of 5 m and a peak height of 2 m.
                     </p>
                 </header>
 
@@ -50,29 +49,35 @@
                         <span>Modeling tool</span>
                     </div>
                 </div>
-                <figure>
-                    <a href="../assets/images/catapult.jpg" target="_blank" rel="noopener">
-                        <img src="../assets/images/catapult.jpg" alt="Catapult Design Competition" loading="lazy">
-                    </a>
-                    <figcaption>Catapult Design Competition</figcaption>
-                </figure>
+                <div class="media-grid">
+                    <figure>
+                        <a href="../assets/images/catapult.jpg" target="_blank" rel="noopener">
+                            <img src="../assets/images/catapult.jpg" alt="Side view of the laser-cut MDF frame with an arc of adjustment holes" loading="lazy">
+                        </a>
+                        <figcaption>Adjustable launch angle</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="../assets/images/catapult-overhead.png" target="_blank" rel="noopener">
+                            <img src="../assets/images/catapult-overhead.png" alt="Overhead view of the ball and circular opening inside the catapult frame" loading="lazy">
+                        </a>
+                        <figcaption>Launch mechanism from above</figcaption>
+                    </figure>
+                </div>
 
                 <section class="detail-section">
                     <h2>Modeling and design</h2>
                     <p>
-                        Our team of three developed a Python model to predict the relationship between launch
-                        conditions and trajectory. We built a laser-cut MDF prototype and conducted tests across
-                        multiple target coordinates to calibrate the model.
+                        We wrote a Python model to predict the launch angle and stored energy needed to hit a target.
+                        We tested our laser-cut MDF prototype at several distances and used the results to calibrate
+                        the model.
                     </p>
                 </section>
 
                 <section class="detail-section">
                     <h2>Competition</h2>
                     <p>
-                        On the day of the competition, we were assigned a target distance and a required
-                        intermediate height. The project helped me understand the importance of combining
-                        theoretical predictions with physical testing, especially when a model must account for
-                        real-world behavior.
+                        On competition day, we had to set the catapult so the ball would pass through an assigned
+                        height on its way to a target at a randomly chosen distance.
                     </p>
                 </section>
 
@@ -84,7 +89,7 @@
 
         <footer>
             <span>Melissa Gonzalez · Engineering Portfolio</span>
-            <a href="../contact.html">Get in touch</a>
+            <a href="../about.html#contact">Get in touch</a>
         </footer>
     </body>
 </html>

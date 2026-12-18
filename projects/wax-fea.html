@@ -17,7 +17,7 @@
                     <a href="../experience.html">Experience</a>
                     <a href="../about.html">About</a>
                     <a href="../beyond-engineering.html">Beyond Engineering</a>
-                    <a href="../contact.html">Contact</a>
+                    <a class="button" href="../about.html#contact">Contact</a>
                 </div>
             </nav>
         </header>
@@ -27,13 +27,12 @@
                 <a class="back" href="../projects.html">← All projects</a>
 
                 <header class="project-heading">
-                    <p class="eyebrow">Simulation · In development</p>
+                    <p class="eyebrow">MEAM 5270 · Finite element analysis</p>
                     <h1>Wax Reservoir Thermal FEA</h1>
                     <p class="lede">
-                        To support our senior design wax 3D printer, I developed a transient thermal model in
-                        COMSOL Multiphysics to investigate heat transfer and phase change in a soy wax
-                        reservoir. The goal was to better understand how the wax melts over time and whether the
-                        proposed heating conditions are sufficient for printing.
+                        Can a temperature sensor on the outside of our 3D printer’s wax reservoir tell us
+                        when the wax is ready to flow? My partner and I modeled how heat moves from the
+                        aluminum casing into the soy wax to see what a wall sensor might miss.
                     </p>
                 </header>
 
@@ -43,59 +42,91 @@
                         <span>Simulation software</span>
                     </div>
                     <div>
-                        <strong>Transient</strong>
-                        <span>Thermal analysis</span>
+                        <strong>2D and 3D</strong>
+                        <span>Axisymmetric and full CAD models</span>
                     </div>
                     <div>
                         <strong>Phase change</strong>
-                        <span>Physics modeled</span>
+                        <span>Solid soy wax to liquid</span>
                     </div>
                 </div>
-                <figure>
-                    <a href="../assets/images/wax-fea.svg" target="_blank" rel="noopener">
-                        <img src="../assets/images/wax-fea.svg" alt="Wax Reservoir Thermal FEA" loading="lazy">
+                <figure class="fea-result">
+                    <a class="fea-plot" href="../assets/images/wax-fea-temperature-670s.png" target="_blank" rel="noopener">
+                        <img src="../assets/images/wax-fea-temperature-670s.png"
+                             alt="COMSOL temperature map at 670 seconds. The wax is cooler in the center than at the wall. The color scale spans 326 to 335 K.">
                     </a>
-                    <figcaption>Wax Reservoir Thermal FEA</figcaption>
+                    <figcaption>At 670 seconds, the 3D simulation shows a cooler center surrounded by a ring of warmer wax.</figcaption>
                 </figure>
 
                 <section class="detail-section">
-                    <h2>Engineering question</h2>
+                    <h2>Heating the wax before printing</h2>
                     <p>
-                        Heating the reservoir does not necessarily mean that all of the wax has melted
-                        uniformly. I wanted to evaluate the temperature distribution and melt fraction over time
-                        to identify potential cold regions and estimate the progress of melting.
+                        Our senior design printer uses a piston to push melted wax through a narrow nozzle.
+                        If wax near the nozzle stays solid, it can block the flow even when the rest of the
+                        reservoir is warm. That made the nozzle and the center of the chamber two places I
+                        wanted to examine closely.
                     </p>
+                    <div class="media-grid">
+                        <figure>
+                            <a href="../assets/images/wax-fea-extrusion.png" target="_blank" rel="noopener">
+                                <img src="../assets/images/wax-fea-extrusion.png"
+                                     alt="Cross-section of the piston above the wax chamber and tapered nozzle" loading="lazy">
+                            </a>
+                            <figcaption>Our syringe-style extrusion mechanism</figcaption>
+                        </figure>
+                        <figure>
+                            <a href="../assets/images/wax-fea-reservoir.png" target="_blank" rel="noopener">
+                                <img src="../assets/images/wax-fea-reservoir.png"
+                                     alt="CAD model of the cylindrical wax reservoir with a tapered nozzle at its base" loading="lazy">
+                            </a>
+                            <figcaption>Reservoir and nozzle geometry</figcaption>
+                        </figure>
+                    </div>
                 </section>
 
                 <section class="detail-section">
-                    <h2>Modeling approach</h2>
+                    <h2>Modeling the same reservoir in 2D and 3D</h2>
                     <p>
-                        I modeled transient heat transfer and phase change in the reservoir, using
-                        temperature-dependent melting behavior to investigate the wax response. I also compared
-                        coarse, normal, and fine meshes to evaluate numerical sensitivity. The final case study
-                        should include the governing equations, material properties, initial and boundary
-                        conditions, and mesh-convergence results.
+                        Because the reservoir is symmetric around its vertical axis, we could represent it
+                        in 2D with a single cross-section. For the 3D model, we imported the CAD assembly
+                        into COMSOL and used smaller mesh elements around the tapered nozzle to capture
+                        its narrow geometry.
                     </p>
-                    <!-- Add your approved model geometry and mesh images here. -->
+                    <p>
+                        As wax melts, it absorbs energy even when its temperature changes very little.
+                        We accounted for that energy by varying the wax’s effective heat capacity with
+                        temperature.
+                    </p>
+                    <div class="media-grid">
+                        <figure>
+                            <a href="../assets/images/wax-fea-axisymmetric.png" target="_blank" rel="noopener">
+                                <img src="../assets/images/wax-fea-axisymmetric.png"
+                                     alt="2D reservoir cross-section, triangular mesh and temperature field with heat spreading inward from the casing" loading="lazy">
+                            </a>
+                            <figcaption>2D geometry, triangular mesh and temperature distribution</figcaption>
+                        </figure>
+                        <figure>
+                            <a href="../assets/images/wax-fea-mesh.png" target="_blank" rel="noopener">
+                                <img src="../assets/images/wax-fea-mesh.png"
+                                     alt="Finite element mesh with smaller elements around the base and nozzle" loading="lazy">
+                            </a>
+                            <figcaption>3D mesh with finer elements near the nozzle</figcaption>
+                        </figure>
+                    </div>
                 </section>
 
                 <section class="detail-section">
-                    <h2>Preliminary results</h2>
+                    <h2>What a wall sensor could miss</h2>
                     <p>
-                        I evaluated the temperature distribution and melt fraction as functions of time, rather
-                        than using a single temperature measurement as evidence of complete melting. These
-                        outputs provide a basis for assessing heating performance and identifying areas for
-                        design improvement.
+                        The temperature map showed me how much a single reading can leave out. Even as
+                        the wax near the casing warmed up, the center stayed cooler. The simulation
+                        left one practical question open. When would the wax flow consistently through
+                        the nozzle?
                     </p>
-                    <!-- Add actual temperature, melt fraction and mesh convergence plots here. -->
-                </section>
-
-                <section class="detail-section">
-                    <h2>Connection to senior design</h2>
                     <p>
-                        The analysis can inform heater operation and reservoir design, but the predictions still
-                        need to be compared with experimental measurements. This case study will be updated with
-                        the final simulation plots and verified numerical results.
+                        To establish a warm-up time, I’d measure temperatures at the wall and near the
+                        nozzle on the physical printer while recording wax flow. Repeating that test
+                        would show whether the same wall temperature reliably predicts steady extrusion.
                     </p>
                     <a class="button secondary" href="wax-printer.html">Back to wax 3D printer →</a>
                 </section>
@@ -108,7 +139,7 @@
 
         <footer>
             <span>Melissa Gonzalez · Engineering Portfolio</span>
-            <a href="../contact.html">Get in touch</a>
+            <a href="../about.html#contact">Get in touch</a>
         </footer>
     </body>
 </html>
