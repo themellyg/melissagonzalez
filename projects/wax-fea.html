@@ -30,9 +30,9 @@
                     <p class="eyebrow">MEAM 5270 · Finite element analysis</p>
                     <h1>Wax Reservoir Thermal FEA</h1>
                     <p class="lede">
-                        Can a temperature sensor on the outside of our 3D printer’s wax reservoir tell us
-                        when the wax is ready to flow? My partner and I modeled how heat moves from the
-                        aluminum casing into the soy wax to see what a wall sensor might miss.
+                        Can a sensor on the reservoir wall tell us when the wax is ready to flow? My partner
+                        and I modeled heat transfer from the aluminum casing into the soy wax. The center
+                        stayed cooler than the wall.
                     </p>
                 </header>
 
@@ -61,10 +61,9 @@
                 <section class="detail-section">
                     <h2>Heating the wax before printing</h2>
                     <p>
-                        Our senior design printer uses a piston to push melted wax through a narrow nozzle.
-                        If wax near the nozzle stays solid, it can block the flow even when the rest of the
-                        reservoir is warm. That made the nozzle and the center of the chamber two places I
-                        wanted to examine closely.
+                        A piston pushes melted wax through a narrow nozzle in our senior design printer.
+                        Solid wax can block the nozzle even when the casing feels warm, so I looked closely
+                        at the nozzle and the center of the reservoir.
                     </p>
                     <div class="media-grid">
                         <figure>
@@ -92,9 +91,9 @@
                         STEP file and importing it into COMSOL.
                     </p>
                     <p>
-                        I caught a scale error on import. COMSOL was reading the dimensions in meters,
-                        so I switched the import units to inches to match the design. I then set the
-                        thermal boundary conditions and defined the wax’s material properties.
+                        I spotted a scale error when COMSOL read the dimensions in meters. I switched the
+                        import units to inches to match the design, then set the thermal boundary conditions
+                        and the wax’s material properties.
                     </p>
                     <div class="media-grid">
                         <figure>
@@ -127,10 +126,9 @@
                 <section class="detail-section">
                     <h2>What a wall sensor could miss</h2>
                     <p>
-                        In the simulation, wax near the wall warmed up while the center stayed cooler.
-                        To find out when the printer can extrude wax consistently, I’d measure the
-                        wall and nozzle temperatures during repeated warm-up tests and record when
-                        steady flow begins.
+                        The simulation showed a temperature difference, but it couldn’t tell us when the
+                        printer would extrude wax consistently. I’d repeat the warm-up test on the printer,
+                        recording the wall and nozzle temperatures when steady flow begins.
                     </p>
                     <a class="button secondary" href="wax-printer.html">Back to wax 3D printer →</a>
                 </section>
