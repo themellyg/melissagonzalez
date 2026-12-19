@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Air Hockey Table | Melissa Gonzalez</title>
+        <link rel="stylesheet" href="../style.css">
+        <script src="../script.js" defer></script>
+    </head>
+    <body>
+        <header class="site-header">
+            <nav aria-label="Main navigation">
+                <a class="brand" href="../index.html">MG<span>.</span></a>
+                <div class="nav-links">
+                    <a href="../index.html">Home</a>
+                    <a href="../projects.html" aria-current="page">Projects</a>
+                    <a href="../experience.html">Experience</a>
+                    <a href="../about.html">About</a>
+                    <a href="../beyond-engineering.html">Beyond Engineering</a>
+                    <a class="button" href="../about.html#contact">Contact</a>
+                </div>
+            </nav>
+        </header>
+
+        <main id="main">
+            <article class="detail wrap">
+                <a class="back" href="../projects.html">← All projects</a>
+
+                <header class="project-heading">
+                    <p class="eyebrow">Junior MEAM Lab · CAD and woodworking</p>
+                    <h1>Air Hockey Table</h1>
+                    <p class="lede">
+                        Our team built a 2 × 4 ft air hockey table for one person to play against a robotic
+                        arm. We designed the system to track the puck with an overhead camera. My focus was
+                        the table and the 3D-printed game pieces.
+                    </p>
+                </header>
+
+                <section class="detail-section">
+                    <h2>Keeping the playing surface flat</h2>
+                    <p>
+                        I drafted table components in CAD, cut the wood, and helped assemble the frame. I
+                        laser cut a grid of holes 1.15 inches apart so air from the blower could lift the
+                        puck.
+                    </p>
+                    <p>
+                        On our 1 × 1 ft prototype, the puck floated, but the air pressure bowed the ⅛-inch MDF
+                        surface. We doubled the thickness to ¼ inch for the full-size table and sealed the
+                        joints to limit air leaks. The surface stayed nearly flat during testing.
+                    </p>
+                    <div class="media-grid">
+                        <figure>
+                            <a href="../assets/images/air-hockey-table.jpg" target="_blank" rel="noopener">
+                                <img src="../assets/images/air-hockey-table.jpg" alt="Wooden air hockey table with raised rails on a shop bench" loading="lazy">
+                            </a>
+                            <figcaption>Wooden frame and playing surface</figcaption>
+                        </figure>
+                        <figure>
+                            <a href="../assets/images/air-hockey-assembly.jpg" target="_blank" rel="noopener">
+                                <img src="../assets/images/air-hockey-assembly.jpg" alt="Table fitted with an overhead frame and a linkage attached to a striker" loading="lazy">
+                            </a>
+                            <figcaption>Table with the striker mechanism installed</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <section class="detail-section">
+                    <h2>3D-printed parts</h2>
+                    <p>
+                        I designed and 3D printed the puck, handheld striker, rounded corners, and goal
+                        cups. We press-fit the corners onto the frame so they sat flush with the playing
+                        surface and screwed a goal cup to each end to catch the puck.
+                    </p>
+                    <div class="media-grid">
+                        <figure>
+                            <a href="../assets/images/air-hockey-corner.png" target="_blank" rel="noopener">
+                                <img src="../assets/images/air-hockey-corner.png" alt="Dimensioned corner drawing showing the curved inner edge and the slot that fits over the frame" loading="lazy">
+                            </a>
+                            <figcaption>Rounded corner where the side and end rails meet</figcaption>
+                        </figure>
+                        <figure>
+                            <a href="../assets/images/air-hockey-goal.png" target="_blank" rel="noopener">
+                                <img src="../assets/images/air-hockey-goal.png" alt="Dimensioned drawing of the open goal cup with two mounting holes on each side" loading="lazy">
+                            </a>
+                            <figcaption>Goal cup mounted below the goal opening</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <section class="detail-section">
+                    <h2>Testing the robotic opponent</h2>
+                    <p>
+                        On test day, the arm moved smoothly across its half of the table. We still had to
+                        integrate the camera’s puck tracking with the arm controls.
+                    </p>
+                </section>
+
+                <div class="end-link">
+                    <a class="button" href="../projects.html">Explore more projects</a>
+                </div>
+            </article>
+        </main>
+
+        <footer>
+            <span>Melissa Gonzalez · Engineering Portfolio</span>
+            <a href="../about.html#contact">Get in touch</a>
+        </footer>
+    </body>
+</html>

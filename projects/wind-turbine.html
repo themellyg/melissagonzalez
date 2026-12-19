@@ -30,8 +30,8 @@
                     <p class="eyebrow">Fluid mechanics · Experimental testing</p>
                     <h1>Vertical Axis Wind Turbine</h1>
                     <p class="lede">
-                        I designed a vertical-axis wind turbine to generate power at running speeds. My team tested
-                        small prototypes in a wind tunnel to predict how fast a larger turbine would spin.
+                        My team designed a Darrieus turbine to generate power at running speeds. I designed
+                        the airfoils and helped calculate blade tip speed and turbine efficiency.
                     </p>
                 </header>
 
@@ -42,10 +42,10 @@
                     </div>
                     <div>
                         <strong>17 W</strong>
-                        <span>Peak small-scale power</span>
+                        <span>Estimated peak power, small rotor</span>
                     </div>
                     <div>
-                        <strong>154 RPM</strong>
+                        <strong>~155 RPM</strong>
                         <span>Predicted full-scale speed</span>
                     </div>
                 </div>
@@ -53,11 +53,13 @@
                 <section class="detail-section">
                     <h2>Design and prototyping</h2>
                     <p>
-                        After comparing Savonius and Darrieus turbine configurations, I selected a
-                        Darrieus-style design for its potential for higher rotational speed and power output. I
-                        used NACA airfoil data to generate profiles in SolidWorks for 3D printing. Our team
-                        tested two small-scale configurations in a wind tunnel to investigate the effects of
-                        solidity and span.
+                        I used the NACA airfoil equations to sketch the blade profile in SolidWorks, then
+                        extruded the sketch to create a 3D-printable blade for wind tunnel testing.
+                    </p>
+                    <p>
+                        Our first rotor needed about 16.5 m/s of wind to start turning. We increased the blade
+                        span from 5 to 7.5 inches and increased the rotor’s solidity, the fraction of its
+                        swept area covered by the blades. The second rotor reached 440 RPM at 7 m/s.
                     </p>
                     <div class="media-grid">
                         <figure>
@@ -90,17 +92,16 @@
                 <section class="detail-section">
                     <h2>Wind tunnel data</h2>
                     <p>
-                        The small-scale turbine reached approximately 1,400 RPM at an air speed of 10 m/s. Among
-                        the tested electrical loads, a 2.5-ohm load yielded the highest measured power, peaking
-                        at 17 W. The power coefficient reached approximately 0.20–0.28, informing our
-                        predictions for the larger turbine.
+                        Our second rotor reached about 1,400 RPM at 10 m/s. We estimated peak power at 17 W
+                        with a 2.5 Ω load at 9.5 m/s. I helped compare the blade tip speed with the wind speed
+                        and calculate the share of wind power the turbine captured.
                     </p>
                     <div class="media-grid">
                         <figure>
                             <a href="../assets/images/wind-power.jpg" target="_blank" rel="noopener">
                                 <img src="../assets/images/wind-power.jpg" alt="Power versus airspeed for three loads, with the 2.5-ohm curve rising highest" loading="lazy">
                             </a>
-                            <figcaption>Peak power of 17 W with a 2.5 Ω load</figcaption>
+                            <figcaption>Estimated power by airspeed and electrical load</figcaption>
                         </figure>
                         <figure>
                             <a href="../assets/images/wind-cp.jpg" target="_blank" rel="noopener">
@@ -112,11 +113,15 @@
                 </section>
 
                 <section class="detail-section">
-                    <h2>Scaling and fabrication</h2>
+                    <h2>Why we’d test a thicker blade</h2>
                     <p>
-                        We scaled the design up by a factor of 4.5. Using the same tip-speed ratio, we predicted a
-                        full-scale speed of 154 RPM. We built the larger blades from laser-cut MDF ribs, wooden
-                        dowels, and heat-shrink wrap.
+                        We scaled the design up by a factor of 4.5 and predicted about 155 RPM at running
+                        speed. At roughly 6 m/s on demo day, the full-size rotor didn’t start turning.
+                    </p>
+                    <p>
+                        The heat-shrink wrap stretched unevenly between the MDF ribs, changing the shape of
+                        the blades near the leading edge. To investigate the starting problem, I’d compare our
+                        NACA 0015 blades with a thicker NACA 0020 profile at the same wind speed.
                     </p>
                 </section>
 

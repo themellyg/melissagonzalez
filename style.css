@@ -133,6 +133,7 @@ img.wax-components { object-fit: cover; object-position: center bottom; }
     border-top: 1px solid var(--line);
 }
 .timeline h2 { position: relative; }
+.balloon-photo { max-width: 15rem; margin: 0; }
 .timeline h2::before {
     content: "";
     position: absolute;
